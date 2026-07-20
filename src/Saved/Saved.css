@@ -1,0 +1,36 @@
+.saved-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 280px;
+  margin-top: 50px;
+}
+
+.saved-post {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: -10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  margin-bottom: 50px;
+}
+.saved-post-img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+.saved-post-content {
+  margin-top: 10px;
+}
+
+.saved-hashtags {
+  color: #007bff;
+  font-size: 14px;
+}

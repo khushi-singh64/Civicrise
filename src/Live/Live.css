@@ -1,0 +1,63 @@
+.live-page {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f0f2f5;
+  min-height: calc(100vh - 75px);
+  width: 100%;
+  margin-top: 50px;
+  margin-right: 280px;
+}
+
+.live-page h1 {
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.live-page p {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.live-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.stream-item {
+  background: #f9f9f9;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border-left: 4px solid #ff3333;
+}
+
+.stream-item h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.stream-item p {
+  margin: 10px 0;
+  color: #666;
+}
+
+.watch-btn {
+  background-color: #ff3333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.watch-btn:hover {
+  background-color: #cc0000;
+}

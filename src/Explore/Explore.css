@@ -1,0 +1,43 @@
+.explore-page {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f0f2f5;
+  min-height: calc(100vh - 75px);
+  width: 100%;
+  margin-top: 50px;
+  margin-right: 280px;
+}
+
+.explore-page h1 {
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.explore-page p {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.explore-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.explore-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.explore-content li {
+  padding: 10px;
+  margin: 10px 0;
+  background: #f9f9f9;
+  border-left: 4px solid #667eea;
+}

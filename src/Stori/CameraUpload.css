@@ -1,0 +1,58 @@
+.camera-container {
+  margin-top: 10px;
+}
+
+.camera-btn {
+  padding: 8px 14px;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.camera-box {
+  margin-top: 10px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.webcam {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.camera-actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 10px;
+}
+
+.camera-actions button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.preview-box {
+  margin-top: 10px;
+  position: relative;
+}
+
+.preview-box img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 5px;
+}

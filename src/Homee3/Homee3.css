@@ -1,0 +1,138 @@
+
+
+html{
+    font-size:90%;
+}
+body{
+    font:1.6rem helvetica;
+    background-color:#f0f2f5;
+}
+.HomePage{
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height:100vh;
+    padding: 0px;
+    margin: 0px;
+  
+   
+    
+}
+.header{
+    display:flex;
+    justify-content:space-between ;
+    align-items: center;
+   background: #00239c;
+    position: fixed;
+    top:0;
+    width: 100%;
+    height:60px ;
+    border:.1rem black;
+    margin-left: 0px;
+    margin-top: 0px;
+    border-radius: 15px;
+}
+.first-header{
+    display:flex;
+    margin: 0px 0px;
+    padding: 0px 15;
+    align-items: first-start;
+    gap: 10;
+    width: auto;
+    height: 60px;
+    box-sizing: border-box;
+   
+}
+.Search{
+    display:flex;
+    align-items: center;
+    background-color: #F0F2F5;
+    border-radius: 20px;
+    height:36px;
+    padding: 0 12px;          /* FIXED (your syntax was broken) */
+    width: 250px;             /* FIXED */
+    margin: 15px 10px;                /* REMOVE random margin */
+}
+input[type=Search]{
+    width:100%;
+    padding:12px 0px;
+    margin:8px 0;
+    align-items: center;
+    box-sizing: border-box;
+    outline-width: 10px;
+    background-color: #F0F2F5;
+    border:none;
+    height: 100%;
+}
+input::placeholder{font-size:1rem;}
+.web{
+    display:flex;
+    align-items:center;
+    cursor:pointer;
+    color:linear-gradient(5deg, #001f3f, #00ffff);;
+}
+.middle-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.Icon {
+  display: flex;
+  align-items:center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin: 0 30px;
+
+}
+.third-header{
+    display:flex;
+    align-items: center;
+    width: 33vw;
+   
+    
+}
+.Plus{
+    display:flex;
+    align-items: center;
+    cursor:pointer;
+    padding:10px 45px;
+    gap: 10px;
+    /*margin-right:10px;*/
+    margin: 10px 8px;
+    border-radius: 80%;
+    height:2  rem;
+    background-color: #F0F2F5;
+}
+.Pluss{
+    display:flex;
+    align-items: center;
+     cursor:pointer;
+     font-size: 1.2rem;
+     padding:0 10px;
+     font-weight: 500;
+     border-radius: 50%;
+     height:3rem;
+     margin: right 200px;
+}
+.Pluss>div{
+    padding-left: 1px;
+}
+.Pluss>img{
+    border-radius: 50%;
+    width:40px;
+    height:40px;
+    object-fit:cover;
+    display: block;
+}
+.web{
+    display:flex;
+    align-items:center;
+    cursor:pointer;
+    color:linear-gradient(5deg, #001f3f, #00ffff);
+    margin: 5px;
+}

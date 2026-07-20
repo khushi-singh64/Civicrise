@@ -1,0 +1,93 @@
+body {
+  background: #f0f2f5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Wrapper */
+.postWrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto;
+  margin-left: 50px;
+  
+
+}
+
+/* Card */
+.post {
+  width: 96%;
+  max-width: 1100px;
+  margin: 20px auto;
+ 
+  background: white;
+  border-radius: 30px;
+  padding: 35px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.postHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.postHeader h4 {
+  margin: 0;
+}
+
+.time {
+  font-size: 12px;
+  color: gray;
+}
+
+/* Content */
+.postContent p {
+  margin: 12px 0;
+}
+
+.postImage {
+  width: 100%;
+  border-radius: 8px;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: #ddd;
+  margin: 12px 0;
+}
+
+/* Actions */
+.postActions {
+  display: flex;
+  justify-content: space-around;
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.action:hover {
+  color: #1877f2;
+}
+.mainC0ntainer{
+  display: flex;
+}

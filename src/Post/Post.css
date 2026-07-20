@@ -1,0 +1,17 @@
+
+.pst{
+    margin-top: 20px;
+    display: flex;
+    width:85%;
+    justify-content: center;
+    color:white;
+}
+.pst>img{
+    margin:12px;
+}
+.last{
+ width:100%;
+    margin: 15px 0;
+    height:1rem;
+    display: inline;
+}
